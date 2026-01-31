@@ -18,8 +18,6 @@ voti = {"Voti":(18,30,25,22,6,10,5,27)}
 df = pd.DataFrame(voti)
 df["Esito"] = np.where(df["Voti"]>=18, "Promosso", "Bocciato")
 
-
-
 # Esercizio 3
 # Hai due colonne: "ore_lavorate e "paga_oraria", crea una nuova colonna che 
 # calcoli il salario settimanale, applicando un bonus del 10% se le ore sono 
